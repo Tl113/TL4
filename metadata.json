@@ -1,0 +1,5 @@
+{
+  "name": "Generative Random Walkers",
+  "description": "A generative art piece featuring random walkers in a grid, built with p5.js and React.",
+  "requestFramePermissions": ["camera"]
+}
